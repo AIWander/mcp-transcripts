@@ -1,0 +1,12 @@
+[package]
+name = "mcp-transcripts"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "MCP server for reading and searching mcpconfig agent transcripts"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+regex = "1"
+walkdir = "2"
